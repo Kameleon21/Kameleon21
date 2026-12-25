@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 214" width="840" height="214" role="img" aria-label="Kameleon21: Kamil Rogozinski, software engineer in Dublin. Java, Go and TypeScript, mostly tools for the terminal.">
+<style>
+svg{--fg:#1f2328;--muted:#59636e}
+@media (prefers-color-scheme:dark){svg{--fg:#e6edf3;--muted:#9198a1}}
+.bar{fill:#17a398}
+.skinbar{fill:var(--fg);animation:blend 12s infinite}
+@keyframes blend{0%,42%{fill:var(--fg);animation-timing-function:cubic-bezier(.6,0,.3,1)}56%,82%{fill:#17a398;animation-timing-function:cubic-bezier(.6,0,.3,1)}100%{fill:var(--fg)}}
+.word{font-family:"Arial Black","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:900;font-size:128px}
+.line{font:14px "Helvetica Neue",Helvetica,Arial,sans-serif;fill:var(--muted)}
+.who{font-weight:600;fill:var(--fg)}
+@media (prefers-reduced-motion:reduce){.skinbar{animation:none}}
+</style>
+<defs>
+<pattern id="field" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(28)">
+<rect class="bar" width="7" height="3"/></pattern>
+<pattern id="skin" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(118)">
+<rect class="skinbar" width="7" height="3"/><animateTransform attributeName="patternTransform" type="rotate" dur="12s" repeatCount="indefinite" calcMode="spline" values="118;118;28;28;118" keyTimes="0;.42;.56;.82;1" keySplines="0 0 1 1;.6 0 .3 1;0 0 1 1;.6 0 .3 1"/></pattern>
+<clipPath id="frame"><rect width="840" height="176" rx="10"/></clipPath>
+<text id="w" class="word" x="420" y="133" text-anchor="middle" textLength="756" lengthAdjust="spacingAndGlyphs">Kameleon21</text>
+<mask id="hole" maskUnits="userSpaceOnUse" x="0" y="0" width="840" height="176"><rect width="840" height="176" fill="#fff"/><use href="#w" fill="#000"/></mask>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="840" height="176" fill="url(#field)" mask="url(#hole)"/>
+<use href="#w" fill="url(#skin)"/>
+</g>
+<text class="line" x="2" y="202"><tspan class="who">Kamil Rogozinski</tspan>, software engineer in Dublin. Java, Go and TypeScript, mostly tools for the terminal.</text>
+</svg>
