@@ -1,4 +1,4 @@
-<img align="center" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=Hey,%20I%20am%20Kamil%20!%F0%9F%91%8B&fontSize=40" />
+<img align="center" width="100%" src="camo.svg" alt="Kameleon21: Kamil Rogozinski, software engineer in Dublin" />
 
 <p align="center">
   <a href="https://kameleon21.github.io/Personal-Website/">Personal Website</a> •
@@ -6,8 +6,9 @@
   <a href="https://www.linkedin.com/in/kamil-rogozinski/">LinkedIn</a>
 </p>
 
-<img align="center" width="100%" src="kameleon.svg" />
+<img align="center" width="100%" src="shelf.svg" alt="A bookshelf of my public repositories, oldest on the left" />
 
 <img align="center" width="100%" src="space-shooter.gif" />
 
-<!-- To switch to the terminal header, use src="terminal.svg" above. Both are refreshed daily. -->
+<!-- shelf.svg is refreshed daily by scripts/shelf.ts. camo.svg is static: edit and run scripts/camo.ts.
+     kameleon.svg and terminal.svg are still refreshed daily if you want to swap one back in. -->
